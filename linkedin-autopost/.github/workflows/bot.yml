@@ -1,0 +1,49 @@
+name: LinkedIn bot
+
+on:
+  # A cada 30 min, das 7h às 23h30 (horário de Brasília = UTC-3). Madrugada fica parada.
+  # São ~34 execuções/dia, ~1.050 min/mês: cabe nos 2.000 min grátis de repositório privado.
+  schedule:
+    - cron: "*/30 10-23 * * *"
+    - cron: "*/30 0-2 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write   # para salvar data/*.json de volta no repositório
+
+concurrency:
+  group: linkedin-bot
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Rodar o bot
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_PERSON_ID: ${{ secrets.LINKEDIN_PERSON_ID }}
+          LINKEDIN_TOKEN_EXPIRES_AT: ${{ secrets.LINKEDIN_TOKEN_EXPIRES_AT }}
+          GITHUB_USERNAME: ${{ vars.GITHUB_USERNAME }}
+          POST_DAYS: ${{ vars.POST_DAYS || 'mon,thu' }}
+          GENERATE_HOUR: ${{ vars.GENERATE_HOUR || '8' }}
+          DRY_RUN: ${{ vars.DRY_RUN || 'false' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: python -m app.bot
+      - name: Salvar estado
+        if: always()
+        run: |
+          git config user.name "linkedin-bot"
+          git config user.email "linkedin-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || (git commit -m "bot: atualiza estado [skip ci]" && git push)
