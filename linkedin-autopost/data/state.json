@@ -2,18 +2,18 @@
   "drafts": {
     "2": {
       "id": 2,
-      "text": "Decidi começar a usar este espaço para documentar minha rotina de estudos e evolução técnica de forma direta.\n\nMuitas vezes a gente espera o momento perfeito para compartilhar algo: ter um projeto enorme finalizado, dominar totalmente um assunto complexo ou alcançar algum marco expressivo. Só que o processo diário de sentar, estudar e resolver dúvidas reais é onde a maior parte da evolução acontece.\n\nMinha ideia por aqui é simples: compartilhar o que venho praticando, as coisas que estou estudando e o que aprendo na prática, com honestidade sobre os desafios do caminho. Sem enrolação e sem fórmulas prontas, apenas o registro real da minha rotina e dos meus passos.\n\nAcredito que documentar essa trajetória ajuda a manter a consistência, organizar melhor as ideias e acompanhar cada etapa do aprendizado.\n\nComo você costuma organizar e registrar a sua evolução nos estudos ou no trabalho?\n\n#Estudos #Desenvolvimento #CarreiraTech #AprendizadoContinuo",
+      "text": "Eu queria postar mais no LinkedIn, mas sempre perdia o ânimo na hora de escrever. Então criei um bot para me ajudar. 🤖\nFunciona assim:\n📱 Mando uma ideia solta pelo Telegram\n✍️ A IA do Google (Gemini) transforma em rascunho\n✅ Eu reviso, edito e aprovo com um clique\n🚀 O bot publica pela API oficial do LinkedIn\nNada vai ao ar sem a minha aprovação.\nUsei Python, GitHub Actions e as APIs do Telegram, do Gemini e do LinkedIn. Tudo em planos gratuitos.\nNo caminho, aprendi bastante sobre integração de APIs, autenticação e automação.\nE sim: este post foi publicado por ele. 😄\nQue tarefa chata você automatizaria?\n#Python #Automação #APIs #InteligênciaArtificial",
       "idea_id": 1,
       "category": "geral",
       "source": "ideia",
       "media": [],
       "link": null,
       "status": "pending",
-      "tg_message_id": 8,
+      "tg_message_id": 17,
       "created_at": "2026-12-22T01:19:02+00:00"
     }
   },
-  "telegram_offset": 621803471,
-  "next_id": 4,
+  "telegram_offset": 621803473,
+  "next_id": 5,
   "last_scheduled_date": "2026-12-21"
 }
