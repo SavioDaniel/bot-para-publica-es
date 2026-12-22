@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "draft_id": 2,
+    "urn": "urn:li:share:7540958905212747776",
+    "category": "geral",
+    "text": "Eu queria postar mais no LinkedIn, mas sempre perdia o ânimo na hora de escrever. Então criei um bot para me ajudar. 🤖\nFunciona assim:\n📱 Mando uma ideia solta pelo Telegram\n✍️ A IA do Google (Gemini) transforma em rascunho\n✅ Eu reviso, edito e aprovo com um clique\n🚀 O bot publica pela API oficial do LinkedIn\nNada vai ao ar sem a minha aprovação.\nUsei Python, GitHub Actions e as APIs do Telegram, do Gemini e do LinkedIn. Tudo em planos gratuitos.\nNo caminho, aprendi bastante sobre integração de APIs, autenticação e automação.\nE sim: este post foi publicado por ele. 😄\nQue tarefa chata você automatizaria?\n#Python #Automação #APIs #InteligênciaArtificial",
+    "media": [],
+    "link": null,
+    "published_at": "2026-12-22T01:58:27+00:00"
+  }
+]
