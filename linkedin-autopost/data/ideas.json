@@ -43,5 +43,14 @@
     "media": [],
     "media_group_id": null,
     "created_at": "2026-12-23T02:46:23+00:00"
+  },
+  {
+    "id": 8,
+    "text": "Abri no GitHub o código do meu bot de LinkedIn, aquele do post anterior. Conte de forma simples como ele funciona por dentro: a ideia chega pelo Telegram, o Gemini escreve o rascunho, eu aprovo e a API oficial do LinkedIn publica. Tudo em Python, rodando no GitHub Actions, sem servidor. Convide a pessoa a ver o código e dar sugestões. https://github.com/SavioDaniel/bot-para-publica-es",
+    "category": "projeto",
+    "used": false,
+    "media": [],
+    "media_group_id": null,
+    "created_at": "2026-12-26T02:58:35+00:00"
   }
 ]
