@@ -14,18 +14,18 @@
     },
     "7": {
       "id": 7,
-      "text": "Conciliar a rotina de trabalho com o aprofundamento contínuo em análise e ciência de dados é um processo constante.\n\nSou formado em Engenharia de Computação e hoje atuo profissionalmente com o foco direcionado para a área de dados. No dia a dia, meu trabalho e meus estudos giram bastante em torno do trio clássico: Python, SQL e Jupyter Notebook.\n\nMais do que buscar ferramentas novas a todo momento, tenho priorizado consolidar essa base técnica. Construir boas consultas em SQL, estruturar análises limpas no Jupyter e usar Python para resolver problemas práticos são passos essenciais para gerar valor com dados reais.\n\nA ideia por aqui é compartilhar com mais frequência essa rotina, os aprendizados práticos e a evolução do meu portfólio. Sem fórmulas mágicas, apenas documentando o processo de trabalho e estudo contínuo.\n\nPara quem também atua ou estuda dados: qual ferramenta ou linguagem tem sido o foco principal da sua rotina ultimamente?\n\n#CienciaDeDados #AnaliseDeDados #Python #SQL #EngenhariaDeComputacao",
+      "text": "Abri no GitHub o código do bot que escreve os rascunhos dos meus posts aqui no LinkedIn.\n\nEu queria postar com mais frequência, mas travava na hora de escrever. Então montei um fluxo simples:\n\n1. Mando uma ideia pelo Telegram\n2. O Gemini transforma em rascunho\n3. Eu reviso, edito e aprovo\n4. A API oficial do LinkedIn publica\n\nTudo em Python, rodando no GitHub Actions, sem servidor. E nada vai ao ar sem a minha aprovação.\n\nO que mais aprendi foi a integrar APIs diferentes em um mesmo fluxo e a cuidar da autenticação sem deixar chaves no código.\n\nO código está aqui: https://github.com/SavioDaniel/bot-para-publica-es\n\nSe você der uma olhada, me conta: o que melhoraria nele?\n\n#Python #Automação #APIs #GitHubActions",
       "idea_id": 3,
       "category": "geral",
       "source": "ideia",
       "media": [],
-      "link": null,
+      "link": "https://github.com/SavioDaniel/bot-para-publica-es",
       "status": "pending",
-      "tg_message_id": 31,
+      "tg_message_id": 37,
       "created_at": "2026-12-24T17:09:05+00:00"
     }
   },
-  "telegram_offset": 621803483,
+  "telegram_offset": 621803485,
   "next_id": 9,
   "last_scheduled_date": "2026-12-24"
 }
