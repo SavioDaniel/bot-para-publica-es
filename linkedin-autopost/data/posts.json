@@ -7,5 +7,14 @@
     "media": [],
     "link": null,
     "published_at": "2026-12-22T01:58:27+00:00"
+  },
+  {
+    "draft_id": 7,
+    "urn": "urn:li:share:7542427837157527552",
+    "category": "geral",
+    "text": "Abri no GitHub o código do bot que escreve os rascunhos dos meus posts aqui no LinkedIn.\n\nEu queria postar com mais frequência, mas travava na hora de escrever. Então montei um fluxo simples:\n\n1. Mando uma ideia pelo Telegram\n2. O Gemini transforma em rascunho\n3. Eu reviso, edito e aprovo\n4. A API oficial do LinkedIn publica\n\nTudo em Python, rodando no GitHub Actions, sem servidor. E nada vai ao ar sem a minha aprovação.\n\nO que mais aprendi foi a integrar APIs diferentes em um mesmo fluxo e a cuidar da autenticação sem deixar chaves no código.\n\nO código está aqui: https://github.com/SavioDaniel/bot-para-publica-es\n\nSe você der uma olhada, me conta: o que melhoraria nele?\n\n#Python #Automação #APIs #GitHubActions",
+    "media": [],
+    "link": "https://github.com/SavioDaniel/bot-para-publica-es",
+    "published_at": "2026-12-26T03:15:28+00:00"
   }
 ]

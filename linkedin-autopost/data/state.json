@@ -20,12 +20,12 @@
       "source": "ideia",
       "media": [],
       "link": "https://github.com/SavioDaniel/bot-para-publica-es",
-      "status": "pending",
+      "status": "published",
       "tg_message_id": 37,
       "created_at": "2026-12-24T17:09:05+00:00"
     }
   },
-  "telegram_offset": 621803485,
+  "telegram_offset": 621803486,
   "next_id": 9,
   "last_scheduled_date": "2026-12-24"
 }
