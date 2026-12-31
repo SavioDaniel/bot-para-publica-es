@@ -23,9 +23,21 @@
       "status": "published",
       "tg_message_id": 37,
       "created_at": "2026-12-24T17:09:05+00:00"
+    },
+    "9": {
+      "id": 9,
+      "text": "Decidi abrir o código do bot de LinkedIn que comentei recentemente e compartilhar como estruturei esse projeto.\n\nO fluxo por dentro é simples: eu envio uma ideia bruta pelo Telegram, o Gemini gera o rascunho seguindo minhas preferências, eu aprovo a versão final e a API oficial do LinkedIn publica.\n\nTodo o projeto foi feito em Python e roda direto no GitHub Actions, sem precisar de um servidor dedicado ligado o tempo todo. Foi uma forma prática de automatizar o processo mantendo total controle do que vai ao ar.\n\nO repositório está aberto para quem quiser explorar a estrutura, reutilizar partes da lógica ou contribuir. Sugestões de melhoria são muito bem-vindas.\n\nConvido você a acessar o repositório pelo card abaixo para ver o código. Você já usou o GitHub Actions para algum fluxo pessoal desse tipo?\n\n#Python #GitHubActions #Automacao #OpenSource #EngenhariaDeComputacao",
+      "idea_id": 8,
+      "category": "projeto",
+      "source": "ideia",
+      "media": [],
+      "link": "https://github.com/SavioDaniel/bot-para-publica-es",
+      "status": "pending",
+      "tg_message_id": 39,
+      "created_at": "2026-12-31T17:45:07+00:00"
     }
   },
   "telegram_offset": 621803486,
-  "next_id": 9,
-  "last_scheduled_date": "2026-12-24"
+  "next_id": 10,
+  "last_scheduled_date": "2026-12-31"
 }
